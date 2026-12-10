@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# Virtual environment
+.venv/
+venv/
+
+# Build artifacts
+build/
+dist/
+*.spec.bak
+
+# Duplicate model copy (canonical model lives in MonitorCam/assets/)
+models/
+
+# Runtime data / logs
+*.db
+*.log
+monitorcam_selftest_result.txt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
