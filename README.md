@@ -44,8 +44,8 @@ Turn an ordinary Windows PC into a **local surveillance camera**. A single porta
 > 绿色免安装，解压/复制后直接双击 `MonitorCam.exe` 即可运行。目标电脑无需安装 Python 或任何依赖。
 > Portable — just double-click `MonitorCam.exe`. The target PC does not need Python or any dependencies.
 
-- 最新版请到右侧 [Releases](https://github.com/yourname/MonitorCam/releases) 下载 `MonitorCam.exe`（约 113 MB，已内置 YOLO 模型与图标）。
-- Download the latest `MonitorCam.exe` (~113 MB, YOLO model and icon embedded) from [Releases](https://github.com/yourname/MonitorCam/releases).
+- 最新版请到右侧 [Releases](https://github.com/zjcxdxd/MonitorCam/releases) 下载 `MonitorCam.exe`（约 113 MB，已内置 YOLO 模型与图标）。
+- Download the latest `MonitorCam.exe` (~113 MB, YOLO model and icon embedded) from [Releases](https://github.com/zjcxdxd/MonitorCam/releases).
 
 > 提示：首次启动或刚解压时 Windows SmartScreen 可能提示，点击“更多信息 → 仍要运行”即可（本项目未做付费代码签名证书）。
 > Note: Windows SmartScreen may warn on first run — choose “More info → Run anyway” (the project is not signed with a paid code-signing certificate).
